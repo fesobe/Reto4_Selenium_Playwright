@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"D:\LiteThinking\TestingAutomatizacionWeb\PlaywrightPomLab\features\login_usuario.feature: Inicio de sesión exitoso de un usuario registrado","8244","test_inicio_de_sesión_exitoso_de_un_usuario_registrado","steps","2026-06-08","passed","2026-06-08","","test_login_usuario","",""
+"D:\LiteThinking\TestingAutomatizacionWeb\PlaywrightPomLab\features\registro_usuario.feature: Registro exitoso de un nuevo usuario","6774","test_registro_exitoso_de_un_nuevo_usuario","steps","2026-06-08","passed","2026-06-08","","test_regisro_usuario","",""

@@ -1,0 +1,1 @@
+[{"uid":"4d50467d344c1672","name":"test_inicio_de_sesión_exitoso_de_un_usuario_registrado","time":{"start":1780942698200,"stop":1780942706444,"duration":8244},"status":"passed","severity":"normal"},{"uid":"62a9f185968a516","name":"test_registro_exitoso_de_un_nuevo_usuario","time":{"start":1780942706792,"stop":1780942713566,"duration":6774},"status":"passed","severity":"normal"}]
